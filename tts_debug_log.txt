@@ -1,0 +1,2 @@
+ERROR: mat1 and mat2 shapes cannot be multiplied (1x1536 and 1280x768)
+ERROR: mat1 and mat2 shapes cannot be multiplied (1x1536 and 1280x768)
